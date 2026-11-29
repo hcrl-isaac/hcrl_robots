@@ -10,3 +10,9 @@ The URDF carries the head and waist RGB-D camera frames (`head_booster_stereo_rg
 `waist_booster_stereo_rgb_link`).
 
 Joint ranges are Booster's published ones; they have not yet been checked against the T2's hardware stops.
+
+`t2_revo2.urdf` and `t2_revo2.xml` are the same T2 with Booster's BrainCo Revo2 hands
+(booster_assets `robots/T2/T2_31dof_Revo2Hand`, @3c2dfa9): each `*_wrist_roll_link` and everything below it comes
+from that variant, every other element from `t2.urdf` / `t2.xml`, so the body, feet and ranges match the no-hand T2.
+Each hand has 11 joints; in the URDF 5 of them mimic another (6 actuated), while the MJCF actuates all 11.
+Booster's Revo2 file widens the ankle pitch range to [-0.838, 0.576]; the T2 keeps its own [-0.646, 0.332].
