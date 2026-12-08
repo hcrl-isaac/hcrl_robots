@@ -162,7 +162,7 @@
                         <geom class="visual" mesh="left_thumb_proximal_visual_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="left_thumb_proximal_link_collision" class="collision" type="mesh" mesh="left_thumb_proximal_link" />
                         <body name="left_thumb_distal_link" pos="0 -0.052 0">
-                          <inertial pos="0.00230662 -0.0109516 -0.00123487" quat="-0.154022 0.817907 0.119609 0.541294" mass="0.012" diaginertia="8.71937e-07 6.92661e-07 3.43083e-07" />
+                          <inertial pos="1.60632029e-07 -0.0117550363 1.13715263e-05" mass="0.012" fullinertia="3.35618573e-07 2.30714503e-07 4.39132283e-07 3.83714003e-11 5.38950739e-12 -2.50366078e-08" />
                           <joint name="left_thumb_distal_joint" pos="0 0 0" axis="-1 0 0" range="0 1.03" actuatorfrcrange="-1.1 1.1" />
                           <geom class="visual" mesh="left_thumb_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                           <geom name="left_thumb_distal_link_collision" class="collision" type="mesh" mesh="left_thumb_distal_link" />
@@ -177,7 +177,7 @@
                       <geom class="visual" mesh="left_index_proximal_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="left_index_proximal_link_collision" class="collision" type="mesh" mesh="left_index_proximal_link" />
                       <body name="left_index_distal_link" pos="0 0 0.032">
-                        <inertial pos="0.00317525 5.29762e-08 0.0169679" quat="0.706084 0.0380162 0.0380125 0.706084" mass="0.011" diaginertia="7.45606e-07 7.31321e-07 8.7596e-08" />
+                        <inertial pos="0.00506248556 5.29761629e-08 0.0165189029" mass="0.011" fullinertia="6.11657026e-07 7.85564994e-07 2.47218936e-07 1.23235206e-12 -2.89537659e-07 4.0435622e-12" />
                         <joint name="left_index_distal_joint" pos="0 0 0" axis="0 1 0" range="0 1.63" actuatorfrcrange="-2 2" />
                         <geom class="visual" mesh="left_index_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="left_index_distal_link_collision" class="collision" type="mesh" mesh="left_index_distal_link" />
@@ -191,7 +191,7 @@
                       <geom class="visual" mesh="left_middle_proximal_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="left_middle_proximal_link_collision" class="collision" type="mesh" mesh="left_middle_proximal_link" />
                       <body name="left_middle_distal_link" pos="0 0 0.037" quat="0.997999 0 0.0632278 0">
-                        <inertial pos="0.00140097 -2.38806e-08 0.0199686" quat="0.707156 0.00218065 0.00218097 0.707051" mass="0.011" diaginertia="1.04502e-06 1.02556e-06 1.1198e-07" />
+                        <inertial pos="0.00346095152 -2.38805788e-08 0.019673459" mass="0.011" fullinertia="9.40105763e-07 1.06828591e-06 2.20691758e-07 3.0535729e-12 -3.00933379e-07 1.16041641e-12" />
                         <joint name="left_middle_distal_joint" pos="0 0 0" axis="0 1 0" range="0 1.63" actuatorfrcrange="-2 2" />
                         <geom class="visual" mesh="left_middle_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="left_middle_distal_link_collision" class="collision" type="mesh" mesh="left_middle_distal_link" />
@@ -205,7 +205,7 @@
                       <geom class="visual" mesh="left_ring_proximal_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="left_ring_proximal_link_collision" class="collision" type="mesh" mesh="left_ring_proximal_link" />
                       <body name="left_ring_distal_link" pos="0 0 0.035" quat="0.997999 0 0.0632278 0">
-                        <inertial pos="0.00129034 4.53539e-08 0.0194548" quat="0.707085 0.0014799 0.00147981 0.707126" mass="0.011" diaginertia="9.89389e-07 9.71389e-07 1.04668e-07" />
+                        <inertial pos="0.00330805602 4.53538634e-08 0.0191705065" mass="0.011" fullinertia="8.89735924e-07 1.01271107e-06 2.09643664e-07 7.18592512e-13 -2.90098324e-07 -4.26578268e-13" />
                         <joint name="left_ring_distal_joint" pos="0 0 0" axis="0 1 0" range="0 1.63" actuatorfrcrange="-2 2" />
                         <geom class="visual" mesh="left_ring_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="left_ring_distal_link_collision" class="collision" type="mesh" mesh="left_ring_distal_link" />
@@ -219,7 +219,7 @@
                       <geom class="visual" mesh="left_pinky_proximal_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="left_pinky_proximal_link_collision" class="collision" type="mesh" mesh="left_pinky_proximal_link" />
                       <body name="left_pinky_distal_link" pos="0 0 0.029">
-                        <inertial pos="0.00314664 -1.39005e-07 0.0154188" quat="0.705138 0.0527333 0.0527275 0.705138" mass="0.011" diaginertia="5.74708e-07 5.71908e-07 7.15109e-08" />
+                        <inertial pos="0.00473718913 -1.39004672e-07 0.0150046806" mass="0.011" fullinertia="4.71545048e-07 6.20811981e-07 2.17977919e-07 9.94065804e-13 -2.30250247e-07 3.77510116e-12" />
                         <joint name="left_pinky_distal_joint" pos="0 0 0" axis="0 1 0" range="0 1.63" actuatorfrcrange="-2 2" />
                         <geom class="visual" mesh="left_pinky_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="left_pinky_distal_link_collision" class="collision" type="mesh" mesh="left_pinky_distal_link" />
@@ -280,7 +280,7 @@
                         <geom class="visual" mesh="right_thumb_proximal_visual_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="right_thumb_proximal_link_collision" class="collision" type="mesh" mesh="right_thumb_proximal_link" />
                         <body name="right_thumb_distal_link" pos="0 0.052 0">
-                          <inertial pos="-0.00229861 0.00826353 -0.00122274" quat="0.507739 0.321773 -0.717314 0.352313" mass="0.012" diaginertia="1.5641e-06 1.44108e-06 2.79429e-07" />
+                          <inertial pos="-6.86982378e-09 0.0117544603 1.13287564e-05" mass="0.012" fullinertia="3.35587091e-07 2.30724258e-07 4.39106357e-07 1.42760086e-11 -1.36763714e-11 2.50349982e-08" />
                           <joint name="right_thumb_distal_joint" pos="0 0 0" axis="1 0 0" range="0 1.03" actuatorfrcrange="-1.1 1.1" />
                           <geom class="visual" mesh="right_thumb_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                           <geom name="right_thumb_distal_link_collision" class="collision" type="mesh" mesh="right_thumb_distal_link" />
@@ -295,7 +295,7 @@
                       <geom class="visual" mesh="right_index_proximal_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="right_index_proximal_link_collision" class="collision" type="mesh" mesh="right_index_proximal_link" />
                       <body name="right_index_distal_link" pos="0 0 0.032">
-                        <inertial pos="0.0060876 -0.0025871 0.0119976" quat="0.432161 0.781 0.433372 0.124357" mass="0.011" diaginertia="1.3275e-06 1.06042e-06 3.35326e-07" />
+                        <inertial pos="0.00506250826 1.61615314e-07 0.0165189471" mass="0.011" fullinertia="6.11651193e-07 7.85554763e-07 2.47217333e-07 -1.0583097e-12 -2.89532683e-07 -1.38613711e-12" />
                         <joint name="right_index_distal_joint" pos="0 0 0" axis="0 1 0" range="0 1.63" actuatorfrcrange="-2 2" />
                         <geom class="visual" mesh="right_index_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="right_index_distal_link_collision" class="collision" type="mesh" mesh="right_index_distal_link" />
@@ -309,7 +309,7 @@
                       <geom class="visual" mesh="right_middle_proximal_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="right_middle_proximal_link_collision" class="collision" type="mesh" mesh="right_middle_proximal_link" />
                       <body name="right_middle_distal_link" pos="0 0 0.037">
-                        <inertial pos="0.00383673 -2.75379e-08 0.0195634" quat="0.705794 0.043657 0.0436614 0.705722" mass="0.011" diaginertia="1.02484e-06 1.00137e-06 1.15978e-07" />
+                        <inertial pos="0.00591597227 -2.75379156e-08 0.0190795802" mass="0.011" fullinertia="8.53306112e-07 1.06827822e-06 3.07484201e-07 2.32038065e-12 -3.81405324e-07 1.08506579e-12" />
                         <joint name="right_middle_distal_joint" pos="0 0 0" axis="0 1 0" range="0 1.63" actuatorfrcrange="-2 2" />
                         <geom class="visual" mesh="right_middle_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="right_middle_distal_link_collision" class="collision" type="mesh" mesh="right_middle_distal_link" />
@@ -323,7 +323,7 @@
                       <geom class="visual" mesh="right_ring_proximal_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="right_ring_proximal_link_collision" class="collision" type="mesh" mesh="right_ring_proximal_link" />
                       <body name="right_ring_distal_link" pos="0 0 0.035">
-                        <inertial pos="0.0036609 5.57858e-08 0.0190714" quat="0.705818 0.0426796 0.0426796 0.705818" mass="0.011" diaginertia="9.70588e-07 9.48747e-07 1.08509e-07" />
+                        <inertial pos="0.00570078357 5.57858095e-08 0.0185997179" mass="0.011" fullinertia="8.06283482e-07 1.01271015e-06 2.93094484e-07 1.39760986e-12 -3.65995989e-07 7.41086321e-13" />
                         <joint name="right_ring_distal_joint" pos="0 0 0" axis="0 1 0" range="0 1.63" actuatorfrcrange="-2 2" />
                         <geom class="visual" mesh="right_ring_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="right_ring_distal_link_collision" class="collision" type="mesh" mesh="right_ring_distal_link" />
@@ -337,7 +337,7 @@
                       <geom class="visual" mesh="right_pinky_proximal_link" rgba="0.2078 0.2078 0.2078 1" />
                       <geom name="right_pinky_proximal_link_collision" class="collision" type="mesh" mesh="right_pinky_proximal_link" />
                       <body name="right_pinky_distal_link" pos="0 0 0.029">
-                        <inertial pos="0.00314681 -1.62934e-07 0.0154194" quat="0.705138 0.0527383 0.0527295 0.705137" mass="0.011" diaginertia="5.74716e-07 5.71914e-07 7.1515e-08" />
+                        <inertial pos="0.00473737736 -1.62934164e-07 0.0150053393" mass="0.011" fullinertia="4.71555139e-07 6.20818384e-07 2.17976831e-07 2.50747319e-12 -2.30246792e-07 5.93411679e-12" />
                         <joint name="right_pinky_distal_joint" pos="0 0 0" axis="0 1 0" range="0 1.63" actuatorfrcrange="-2 2" />
                         <geom class="visual" mesh="right_pinky_distal_link" rgba="0.2078 0.2078 0.2078 1" />
                         <geom name="right_pinky_distal_link_collision" class="collision" type="mesh" mesh="right_pinky_distal_link" />
