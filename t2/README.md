@@ -18,3 +18,4 @@ Each hand has 11 joints; in the URDF 5 of them mimic another (6 actuated), while
 `t2_revo2_open.urdf` is `t2_revo2.urdf` with the 22 finger joints fixed at zero (hands open), leaving the T2's 31 joints.
 
 Booster's Revo2 file widens the ankle pitch range to [-0.838, 0.576]; the T2 keeps its own [-0.646, 0.332].
+Booster's Revo2 MJCF has wrong inertias on the wrist roll and fingertip links; `t2_revo2.xml` takes them from the URDF.
